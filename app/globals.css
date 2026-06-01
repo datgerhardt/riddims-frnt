@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --riddim-green: #22c55e;
+
+  /* Dark app design system */
+  --color-bg: #0a0a0a;
+  --color-surface: #141414;
+  --color-surface-hover: #1e1e1e;
+  --color-border: #2a2a2a;
+  --color-primary: #22c55e;
+  --color-accent-glow: rgba(34, 197, 94, 0.15);
+  --color-text-primary: #ffffff;
+  --color-text-secondary: #9ca3af;
+  --color-text-green: #22c55e;
+  --color-spotify: #1db954;
+}
+
+html,
+body {
+  background: #0a0a0a;
+}
+
+/* Radial glow behind the app logo */
+.logo-glow {
+  background: radial-gradient(
+    ellipse at center,
+    rgba(34, 197, 94, 0.2) 0%,
+    transparent 70%
+  );
+}
+
+/* --- Landing page (light card) --- */
+.hero-glow {
+  background: radial-gradient(
+    120% 90% at 50% 0%,
+    #f6f7f2 0%,
+    #eef0ea 45%,
+    #e7e9e2 100%
+  );
+}
+
+.green-dot-glow {
+  box-shadow: 0 0 28px 6px rgba(34, 197, 94, 0.45);
+}
